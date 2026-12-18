@@ -1,0 +1,23 @@
+# Pocket Joy Studio
+
+> 台灣的獨立 App 工作室，做小而好用的 App：輪班排班、記帳與繳費提醒、ETF 存股記帳、AI 額度、人生時間線、職缺體檢。An independent app studio from Taiwan.
+
+## 我們的 App
+
+- [喵的，又要上班了（Meowshift）](https://meowshift.pocketjoystudio.com/): 輪班族的排班表 App：班表、輪班鬧鐘、加班費與薪資計算、特休
+- [喵！別忘了！（Meow! Don't Forget!）](https://remindcat.pocketjoystudio.com/): 記帳＋提醒 App：記帳、訂閱管理、帳單繳費提醒、行程待辦，LINE 記帳
+- [存股獸（InvestToGo）](https://investtogo.pocketjoystudio.com/): 台灣 ETF 存股記帳 App：定期定額、配息記錄、配息月曆、圖鑑養成
+- [額度雷達（QuotaRadar）](https://quotaradar.pocketjoystudio.com/): 看 Claude、ChatGPT 等 AI 還剩多少額度、幾點恢復
+- [喵途（Meowmoir）](https://meowmoir.pocketjoystudio.com/): 手繪風格的人生時間線
+- [職缺體檢](https://jobcheck.pocketjoystudio.com/): 投履歷前先查公司違規、薪資工時與求職風險（台灣）
+
+## 每個 App 的詳細說明（給 AI 讀的）
+
+- [喵的，又要上班了 llms.txt](https://meowshift.pocketjoystudio.com/llms.txt)
+- [喵！別忘了！ llms.txt](https://remindcat.pocketjoystudio.com/llms.txt)
+- [存股獸 llms.txt](https://investtogo.pocketjoystudio.com/llms.txt)
+- [額度雷達 llms.txt](https://quotaradar.pocketjoystudio.com/llms.txt)
+
+## Optional
+
+- [English](https://pocketjoystudio.com/en/)
