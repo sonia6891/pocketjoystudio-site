@@ -35,11 +35,11 @@ a { color: inherit; }
 /* 首屏：牛仔布章橫幅 */
 .hero { position: relative; color: #fff; background: var(--denim-2) url(img/hero.jpg) center / cover no-repeat; overflow: hidden; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14, 33, 70, 0.55), rgba(14, 33, 70, 0.82)); }
-.hero .wrap { position: relative; padding: 120px 0 76px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.hero .logo { width: 132px; height: 132px; border-radius: 50%; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); }
-.hero h1 { margin: 22px 0 6px; font-size: clamp(34px, 6vw, 58px); line-height: 1.12; letter-spacing: 0.5px; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.3); }
+.hero .wrap { position: relative; padding: 56px 0 44px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.hero .logo { width: 96px; height: 96px; border-radius: 50%; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); }
+.hero h1 { margin: 14px 0 4px; font-size: clamp(34px, 6vw, 58px); line-height: 1.12; letter-spacing: 0.5px; text-shadow: 0 3px 14px rgba(0, 0, 0, 0.3); }
 .hero p { margin: 0; max-width: 640px; font-size: clamp(16px, 2.2vw, 20px); font-weight: 600; opacity: 0.96; }
-.stitch { display: block; width: min(420px, 80%); height: 0; margin: 26px auto 0; border-top: 5px dashed var(--stitch); border-radius: 4px; }
+.stitch { display: block; width: min(420px, 80%); height: 0; margin: 18px auto 0; border-top: 5px dashed var(--stitch); border-radius: 4px; }
 
 /* 區塊 */
 section { padding: 72px 0; }
@@ -74,8 +74,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer a { text-decoration: none; font-weight: 700; color: var(--denim-2); }
 
 @media (max-width: 560px) {
-  .hero .wrap { padding: 92px 0 56px; }
-  .hero .logo { width: 104px; height: 104px; }
+  .hero .wrap { padding: 36px 0 30px; }
+  .hero .logo { width: 76px; height: 76px; }
   section { padding: 56px 0; }
   .apps { grid-template-columns: 1fr; }
   .app { padding: 22px; }

@@ -9,10 +9,8 @@
 |---|---|
 | 喵的，又要上班了 Meowshift | https://meowshift.pocketjoystudio.com/ |
 | 額度雷達 QuotaRadar | https://quotaradar.pocketjoystudio.com/ |
-| 職缺體檢 | https://jobcheck.pocketjoystudio.com/ |
 | 提醒喵 RemindCat | https://remindcat.pocketjoystudio.com/ |
-| 喵途 Meowmoir | https://meowmoir.pocketjoystudio.com/ |
-| 投資袋著走 | https://investtogo.pocketjoystudio.com/ |
+| 存股獸 | https://investtogo.pocketjoystudio.com/ |
 
 - **App 上架或下架時要改**：兩個 `index.html` 裡那張卡片的標籤（`tag soon`「即將上架」）和商店按鈕。
 - 圖（App 圖示都要用 GitHub 上最新的版本，本機資料夾可能落後）：`assets/img/logo.jpg`、`hero.jpg` 來自工作室的刺繡布章大頭貼和 X 橫幅 A；`assets/icons/` 是各 App 的圖示縮成 192px；`og.jpg` 是分享預覽圖。
